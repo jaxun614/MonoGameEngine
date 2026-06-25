@@ -1,0 +1,12 @@
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.csproj.AssemblyReference.cache
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.AssemblyInfoInputs.cache
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.AssemblyInfo.cs
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.csproj.CoreCompileInputs.cache
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/bin/Debug/net9.0/MonoGameEngine.deps.json
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/bin/Debug/net9.0/MonoGameEngine.dll
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/bin/Debug/net9.0/MonoGameEngine.pdb
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.dll
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/refint/MonoGameEngine.dll
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/MonoGameEngine.pdb
+/Users/jacksonadams/Desktop/MyGame/Game/MonoGameEngine/MonoGameEngine/obj/Debug/net9.0/ref/MonoGameEngine.dll
